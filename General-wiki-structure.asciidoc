@@ -1,0 +1,7 @@
+This is the first page of the CHATu wiki.  Here, the wiki will be splitted into four distinct sections:
+
+
+. Reference and additional information about https://github.com/mchigm/CHATu/blob/main/README.md[the README page]
+. Client guide
+. Manual of the client functions
+. Appendix (table of hotkeys, warnings, known bugs, etc.)
