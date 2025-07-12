@@ -1,4 +1,4 @@
-This is the first page of the CHATu wiki.  Here, the wiki will be splitted into four distinct sections:
+This is the first page of the CHATu wiki.  The wiki will be splitted into four distinct sections:
 
 
 . Reference and additional information about https://github.com/mchigm/CHATu/blob/main/README.md[the README page]
